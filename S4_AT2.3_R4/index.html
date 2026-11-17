@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A PixelGear eSports Store oferece computadores gamers, periféricos e acessórios para e-sports.">
+
+    <title>PixelGear eSports Store</title>
+
+    <!-- Fonte do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS da página com a paleta Dark Cherry -->
+    <style>
+        /* Configura ssções gerais */
+        body {
+            background-color: #F7F3F0;
+            color: #252326;
+            font-family: 'Poppins', Arial, Helvetica, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #252326;
+            color: #F7F3F0;
+            text-align: center;
+            padding: 30px;
+            border-bottom: 5px solid #792D45;
+        }
+
+        h1 {
+            color: #E4D9D7;
+        }
+
+        h2, h3 {
+            color: #792D45;
+        }
+
+        /* Espaçamento das seções */
+        section {
+            padding: 20px;
+        }
+
+        /* Cartões de produtos */
+        .product {
+            background-color: #FFFFFF;
+            border: 1px solid #E4D9D7;
+            border-left: 5px solid #792D45;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        /* Imagens dos produtos */
+        .product img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 15px 0;
+        }
+
+        /* Links */
+        a {
+            color: #792D45;
+        }
+
+        /* Botões de interação */
+        .button {
+            display: inline-block;
+            background-color: #792D45;
+            color: #FFFFFF;
+            padding: 10px 16px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .button:hover {
+            background-color: #252326;
+        }
+
+        /* Destaque de foco para navegação por teclado */
+        a:focus-visible {
+            outline: 3px solid #792D45;
+            outline-offset: 3px;
+        }
+
+        /* Separadores */
+        hr {
+            border: none;
+            border-top: 1px solid #E4D9D7;
+            margin: 20px 0;
+        }
+
+        /* Área de rolagem da tabela em telas pequenas */
+        .table-container {
+            max-width: 100%;
+            overflow-x: auto;
+            margin: 20px 0;
+            background-color: #FFFFFF;
+        }
+
+        /* Tabela comparativa */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #FFFFFF;
+        }
+
+        caption {
+            padding: 15px;
+            font-weight: 700;
+            color: #792D45;
+            text-align: left;
+        }
+
+        thead {
+            background-color: #252326;
+            color: #FFFFFF;
+        }
+
+        th, td {
+            padding: 14px;
+            border: 1px solid #E4D9D7;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        tbody th {
+            color: #792D45;
+            background-color: #F7F3F0;
+        }
+
+        tbody tr:hover {
+            background-color: #F7F0F2;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #252326;
+            color: #F7F3F0;
+            text-align: center;
+            padding: 25px;
+            border-top: 5px solid #792D45;
+        }
+
+        footer h2 {
+            color: #E4D9D7;
+        }
+
+        footer a {
+            color: #F2C7D5;
+        }
+
+        /* Adaptação para celulares */
+        @media (max-width: 600px) {
+            header {
+                padding: 20px 12px;
+            }
+
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            .product {
+                padding: 15px;
+            }
+
+            .button {
+                display: block;
+                text-align: center;
+            }
+
+            th, td {
+                padding: 10px;
+            }
+
+            footer {
+                padding: 20px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho e identificação da loja -->
+    <header>
+        <h1>PixelGear eSports Store</h1>
+        <p>Bem-vindo à nossa loja de equipamentos para e-sports!</p>
+    </header>
+    <main>
+
+        <!-- Apresentação da empresa -->
+        <section id="sobre">
+            <h2>Sobre Nós</h2>
+            <p>
+                A PixelGear eSports Store é dedicada a oferecer computadores gamers,
+                periféricos e acessórios para jogadores e entusiastas de e-sports.
+                Nosso objetivo é proporcionar tecnologia e desempenho para melhorar
+                a experiência de jogo.
+            </p>
+            <h3>Missão</h3>
+            <p>Oferecer equipamentos gamers de qualidade para diferentes perfis de jogadores.</p>
+            <h3>Visão</h3>
+            <p>Ser reconhecida pela qualidade dos produtos e pelo atendimento aos clientes.</p>
+            <h3>Valores</h3>
+            <ul>
+                <li>Qualidade e confiança.</li>
+                <li>Inovação e tecnologia.</li>
+                <li>Respeito aos clientes.</li>
+                <li>Compromisso com a satisfação.</li>
+            </ul>
+        </section>
+        <hr>
+
+        <!-- Computador gamer em destaque -->
+        <section id="computadores">
+            <h2>Computadores Gamers de Alta Performance</h2>
+            <article class="product">
+                <h3>PC Gamer Aquario Full Black Edition</h3>
+                <p>
+                    Um computador gamer de alto desempenho, equipado com processador
+                    AMD Ryzen 7 5800X3D e placa de vídeo RTX 5060 Ti, ideal para quem
+                    busca potência e uma experiência imersiva nos jogos.
+                </p>
+
+                <!-- Imagem demonstrativa do computador -->
+                <img
+                    src="https://m.media-amazon.com/images/I/81+OaC-wJRL._AC_UF350,350_QL80_.jpg"
+                    alt="Imagem ilustrativa do PC Gamer Aquario Full Black Edition"
+                    width="300"
+                >
+
+                <!-- Ficha técnica do computador -->
+                <h3>Especificações Técnicas</h3>
+                <ul>
+                    <li><strong>Processador:</strong> AMD Ryzen 7 5800X3D.</li>
+                    <li><strong>Placa de vídeo:</strong> NVIDIA GeForce RTX 5060 Ti de 8 GB.</li>
+                    <li><strong>Memória RAM:</strong> 32 GB DDR4.</li>
+                    <li><strong>Armazenamento:</strong> SSD NVMe de 1 TB.</li>
+                    <li><strong>Fonte:</strong> 750 W.</li>
+                    <li><strong>Conectividade:</strong> Wi-Fi e Bluetooth.</li>
+                    <li><strong>Refrigeração:</strong> Water Cooler de 240 mm.</li>
+                    <li><strong>Sistema operacional:</strong> Windows 11 Pro.</li>
+                    <li><strong>Gabinete:</strong> Full Black com iluminação RGB.</li>
+                </ul>
+                <p>
+                    <small>
+                        Monitor, teclado e mouse não inclusos. Consulte o anúncio
+                        para confirmar as especificações, a garantia e os componentes.
+                    </small>
+                </p>
+
+                <!-- Links de compra e atendimento logo após a ficha técnica -->
+                <p>
+                    <a class="button" href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">
+                        Consultar compra pelo WhatsApp
+                    </a>
+                    <a class="button" href="#contato">
+                        Acessar suporte
+                    </a>
+                </p>
+            </article>
+        </section>
+        <hr>
+
+        <!-- Periféricos e acessórios em destaque -->
+        <section id="perifericos">
+            <h2>Periféricos e Acessórios em Destaque</h2>
+            <article class="product">
+                <h3>Mouse Gamer XYZ</h3>
+                <p>Mouse gamer com sensor óptico e design voltado para jogos.</p>
+                <p>
+                    Preço ilustrativo: de <del>R$ 249,99</del> por
+                    <strong>R$ 199,99</strong>.
+                </p>
+            </article>
+            <article class="product">
+                <h3>Teclado Mecânico ABC</h3>
+                <p>Teclado mecânico com iluminação RGB para jogos e atividades diárias.</p>
+                <p>
+                    Preço ilustrativo: de <del>R$ 350,00</del> por
+                    <strong>R$ 299,99</strong>.
+                </p>
+            </article>
+            <article class="product">
+                <h3>Headset Pro DEF</h3>
+                <p>Headset gamer para comunicação e áudio durante as partidas.</p>
+                <p>Preço ilustrativo: <strong>R$ 249,99</strong>.</p>
+            </article>
+
+            <!-- Lista não ordenada com descrições dos periféricos -->
+            <h3>Periféricos para complementar seu setup</h3>
+            <ul>
+                <li>
+                    <strong>Mouse gamer:</strong>
+                    auxilia na precisão dos movimentos durante os jogos.
+                </li>
+                <li>
+                    <strong>Teclado mecânico:</strong>
+                    oferece resposta tátil e acionamento das teclas.
+                </li>
+                <li>
+                    <strong>Headset gamer:</strong>
+                    permite ouvir os sons dos jogos e conversar com outros jogadores.
+                </li>
+                <li>
+                    <strong>Mousepad:</strong>
+                    oferece uma superfície adequada para movimentar o mouse.
+                </li>
+                <li>
+                    <strong>Monitor gamer:</strong>
+                    exibe as imagens e permite acompanhar as partidas.
+                </li>
+            </ul>
+            <p>
+                <small>
+                    Os periféricos são sugestões de acessórios e podem ser vendidos separadamente.
+                    Os preços apresentados são ilustrativos.
+                </small>
+            </p>
+        </section>
+        <hr>
+
+        <!-- Tabela comparativa de produtos, características e preços -->
+        <section id="comparacao">
+            <h2>Compare Nossos Produtos</h2>
+            <p>
+                Confira as características técnicas e os preços ilustrativos
+                para comparar os produtos da PixelGear.
+            </p>
+            <div class="table-container">
+                <table>
+                    <caption>Comparação de computadores gamers e periféricos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Produto</th>
+                            <th scope="col">Categoria</th>
+                            <th scope="col">Especificações técnicas</th>
+                            <th scope="col">Preço</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">PC Gamer Aquario Full Black</th>
+                            <td>Computador gamer</td>
+                            <td>
+                                Ryzen 7 5800X3D, RTX 5060 Ti de 8 GB,
+                                32 GB DDR4 e SSD NVMe de 1 TB.
+                            </td>
+                            <td>Consultar anúncio</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Mouse Gamer XYZ</th>
+                            <td>Mouse</td>
+                            <td>Sensor óptico e design voltado para jogos.</td>
+                            <td>R$ 199,99</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Teclado Mecânico ABC</th>
+                            <td>Teclado</td>
+                            <td>Teclas mecânicas e iluminação RGB.</td>
+                            <td>R$ 299,99</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Headset Pro DEF</th>
+                            <td>Áudio</td>
+                            <td>Áudio e comunicação para partidas.</td>
+                            <td>R$ 249,99</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                <small>
+                    Os preços dos periféricos são ilustrativos. Consulte os valores
+                    e as especificações atualizados antes da compra.
+                </small>
+            </p>
+        </section>
+        <hr>
+
+        <!-- Etapas de montagem de um computador gamer -->
+        <section id="montagem">
+            <h2>Como Funciona a Montagem</h2>
+            <p>Conheça as principais etapas da montagem de um computador gamer:</p>
+            <ol>
+                <li>Escolha dos componentes de acordo com as necessidades do cliente.</li>
+                <li>Verificação da compatibilidade entre as peças.</li>
+                <li>Montagem dos componentes no gabinete.</li>
+                <li>Conexão dos cabos e instalação do sistema de refrigeração.</li>
+                <li>Instalação do sistema operacional e dos drivers necessários.</li>
+                <li>Testes de funcionamento e verificação do desempenho.</li>
+            </ol>
+        </section>
+    </main>
+    <hr>
+
+    <!-- Rodapé com informações de contato e suporte -->
+    <footer id="contato">
+        <h2>Contato e Suporte</h2>
+        <p>Dúvidas sobre nossos produtos? Entre em contato conosco:</p>
+        <address>
+            E-mail:
+            <a href="mailto:contato@pixelgear.com.br">
+                contato@pixelgear.com.br
+            </a>
+            <br>
+            Atendimento: segunda a sexta, das 9h às 18h.
+        </address>
+        <p>
+            <a class="button" href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer">
+                Falar pelo WhatsApp
+            </a>
+        </p>
+        <p>&copy; 2026 PixelGear eSports Store. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
